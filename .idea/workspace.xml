@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e9c3f1ab-7e42-4be0-916c-372950f17743" name="Changes" comment="Initial commit: Python learning setup">
+      <change afterPath="$PROJECT_DIR$/.idea/Python_Learning.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Day_01_Basics/day01_intro.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000023417199781" />
+      <entry key="S2" value="1.039118648116784" />
+      <entry key="S5" value="1.274096929054409" />
+      <entry key="S10" value="1.5482302470527136" />
+      <entry key="S30" value="2.358963331455566" />
+      <entry key="S60" value="3.943853806052984" />
+      <entry key="M2" value="8.088365851015473" />
+      <entry key="M5" value="23.289329815695698" />
+      <entry key="M10" value="46.589390931910536" />
+      <entry key="M15" value="64.06243779997418" />
+      <entry key="M30" value="93.62834126265554" />
+      <entry key="H1" value="116.3731867254783" />
+      <entry key="H2" value="130.8218449367119" />
+      <entry key="H4" value="139.02936194226527" />
+      <entry key="D1" value="146.44795386457318" />
+      <entry key="W1" value="147.7768292175827" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.6762076467537725E-180" />
+      <entry key="S5" value="2.0517226625141424E-72" />
+      <entry key="S10" value="1.9116888432609366E-36" />
+      <entry key="S30" value="1.941914136741821E-12" />
+      <entry key="S60" value="1.9670960984456446E-6" />
+      <entry key="M2" value="0.0019825585602511794" />
+      <entry key="M5" value="0.1257360877845656" />
+      <entry key="M10" value="0.5014606862005829" />
+      <entry key="M15" value="0.7952422833391439" />
+      <entry key="M30" value="1.261141543051637" />
+      <entry key="H1" value="1.5881689076759054" />
+      <entry key="H2" value="1.782228098381257" />
+      <entry key="H4" value="1.8879766859045704" />
+      <entry key="D1" value="1.9808781685045425" />
+      <entry key="W1" value="1.9972570496652784" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.004351362697856E-6" />
+      <entry key="MS500" value="0.08327343053883986" />
+      <entry key="S2" value="0.5451264355513575" />
+      <entry key="S5" value="0.9250240029117892" />
+      <entry key="S10" value="1.2884383411036664" />
+      <entry key="S30" value="2.23276670035668" />
+      <entry key="S60" value="3.866963637355605" />
+      <entry key="M2" value="8.040857559778702" />
+      <entry key="M5" value="23.383638463971316" />
+      <entry key="M10" value="47.06750678666217" />
+      <entry key="M15" value="64.83858875461861" />
+      <entry key="M30" value="94.87712205739672" />
+      <entry key="H1" value="117.9541512815729" />
+      <entry key="H2" value="132.60015782902641" />
+      <entry key="H4" value="140.91529416533257" />
+      <entry key="D1" value="148.42847841316933" />
+      <entry key="W1" value="149.77403542358604" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NyZEYnIvWOxYtIQDnnm0zRaxnA" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.day01_intro.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e9c3f1ab-7e42-4be0-916c-372950f17743" name="Changes" comment="" />
+      <created>1798221158054</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798221158054</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Initial commit: Python learning setup">
+      <option name="closed" value="true" />
+      <created>1798222137598</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798222137598</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit: Python learning setup" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit: Python learning setup" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/Day_01_Basics/day01_intro.py</url>
+          <line>102</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
